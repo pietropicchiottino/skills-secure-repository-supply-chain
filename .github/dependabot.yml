@@ -1,6 +1,6 @@
 version: 2
 updates:
   - package-ecosystem: "npm"
-    directory: "/code/src/AttendeeSite"
+    directory: "/code/src/AttendeeSite" # <--- Check if this path exists in git
     schedule:
       interval: "daily"
